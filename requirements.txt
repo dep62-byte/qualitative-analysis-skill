@@ -1,0 +1,7 @@
+# Зависимости для scripts/create_google_doc.py (сборка Google Doc)
+google-api-python-client>=2.0.0
+google-auth>=2.0.0
+google-auth-oauthlib>=1.0.0
+
+# Примечание: scripts/run_notebooklm.py дополнительно требует локального
+# (неофициального) клиента NotebookLM — см. README.md. В pip его нет.

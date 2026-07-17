@@ -1,0 +1,15 @@
+# Секреты — НИКОГДА не коммитить
+token*.json
+*credentials*.json
+client_secret*.json
+.env
+*.pem
+
+# Рабочие артефакты
+raw_output.md
+*.raw.md
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
